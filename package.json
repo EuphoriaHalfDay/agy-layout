@@ -1,0 +1,25 @@
+{
+  "name": "agy-layout",
+  "version": "1.0.0",
+  "description": "IDE-style workspace overlay for Antigravity: adds an Agent/IDE page switch, file explorer, editor and AI side panel.",
+  "main": "bootstrap.js",
+  "scripts": {
+    "apply": "node patch.js install",
+    "repair": "node patch.js repair",
+    "uninstall": "node patch.js uninstall",
+    "status": "node patch.js status"
+  },
+  "keywords": [
+    "antigravity",
+    "ide",
+    "layout",
+    "electron",
+    "asar"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@electron/asar": "^3.4.1"
+  }
+}
