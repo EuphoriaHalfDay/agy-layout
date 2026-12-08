@@ -90,6 +90,8 @@ The script copies itself into `%AGY_APP_PATH%\agy-layout` and patches the instal
 - Press **Run** to execute the current file in the bottom panel; **Stop** terminates it.
 - Drag the dividers between panes to resize, double-click to reset.
 
+See the full [usage guide](docs/USAGE.md) for a detailed walkthrough.
+
 ## Maintenance
 
 | Script | Purpose |
