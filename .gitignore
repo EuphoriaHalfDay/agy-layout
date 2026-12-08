@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Local app.asar backups and release output
+backup/
+dist/
+
+# Runtime state and logs
+state.json
+*.log
+*-log.txt

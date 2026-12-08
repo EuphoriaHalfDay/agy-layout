@@ -24,6 +24,19 @@ and reuses the existing conversation pane as the AI side panel.
 - **Non-invasive** — the original Antigravity UI is untouched outside IDE mode, and
   `uninstall.bat` restores `app.asar`.
 
+## Vision
+
+I prefer using Antigravity Agent and Antigravity IDE *together* rather than either one alone:
+chat with the agent while browsing, editing and running code in the same window, without switching
+between two apps.
+
+I don't have the capacity to merge the two applications properly, so this project is a
+lightweight stopgap — a simple explorer and editor embedded in the Agent page, built to test
+whether an "Agent + IDE on one screen" workflow is actually convenient.
+
+If you share this idea, contributions are very welcome: richer IDE features, better UX, or a real
+integration of the two apps. Issues, pull requests and suggestions are all appreciated.
+
 ## Requirements
 
 | Item | Notes |
